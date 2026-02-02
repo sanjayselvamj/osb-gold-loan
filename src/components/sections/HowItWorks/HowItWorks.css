@@ -1,0 +1,81 @@
+.how {
+  background: #ffffff;
+}
+
+/* TIMELINE WRAPPER */
+.timeline {
+  position: relative;
+  margin-top: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Gold line perfectly centered to icons */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 45px;
+  left: 6%;
+  right: 6%;
+  height: 3px;
+  background: var(--gold-light);
+  z-index: 0;
+}
+
+/* EACH STEP */
+.timeline-step {
+  width: 22%;
+  text-align: center;
+  z-index: 1;
+}
+
+/* ICON CIRCLE */
+.timeline-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* TEXT */
+.timeline-text {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark-blue);
+}
+/* Tablet */
+@media (max-width: 1024px) {
+  .timeline {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .timeline::before {
+    display: none;
+  }
+
+  .timeline-step {
+    width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .timeline-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 24px;
+  }
+
+  .timeline-text {
+    font-size: 15px;
+  }
+}

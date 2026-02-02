@@ -1,0 +1,56 @@
+.faq {
+  background: #f9fafb;
+}
+
+.faq-list {
+  max-width: 850px;
+  margin: 50px auto 0;
+}
+
+/* Card */
+.faq-item {
+  background: #ffffff;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+/* Question row */
+.faq-question {
+  padding: 20px 24px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #1f2d3d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* Arrow animation */
+.faq-question svg {
+  transition: transform 0.3s ease;
+}
+
+.rotate {
+  transform: rotate(180deg);
+}
+
+/* Answer hidden */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  padding: 0 24px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* When open */
+.faq-item.active .faq-answer {
+  max-height: 200px;
+  padding: 18px 24px 22px;
+}

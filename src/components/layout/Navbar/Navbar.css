@@ -1,0 +1,100 @@
+.navbar {
+  height: 74px;
+  background: #ffffff;
+  border-bottom: 1px solid #ececec;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* layout */
+.nav-container {
+  max-width: 1400px;
+  height: 100%;
+  margin: auto;
+  padding: 0 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* logo */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.4px;
+}
+
+.nav-logo img {
+  height: 30px;
+  width: auto;
+}
+
+/* links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 42px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2d2d2d;
+  font-weight: 600;
+  font-size: 14.5px;
+  letter-spacing: 0.3px;
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+/* gold underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0%;
+  height: 2px;
+  background: var(--gold);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Apply Now button */
+.apply-btn {
+  background: linear-gradient(90deg, #b8892d, #d4a843);
+  color: white !important;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: 700;
+  box-shadow: 0 6px 14px rgba(184,137,45,0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.apply-btn::after {
+  display: none;
+}
+
+.apply-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(184,137,45,0.45);
+}
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--gold);
+}
